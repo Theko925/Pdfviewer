@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PDFViewer</string>
+    <string name="open_pdf_file">Open PDF File</string>
+</resources>
